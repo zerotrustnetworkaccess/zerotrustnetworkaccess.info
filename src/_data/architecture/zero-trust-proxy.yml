@@ -293,4 +293,4 @@ vendors:
     deployment: "SaaS or Self-hosted"
     pricing: "Published"
     sales_channel: ""
-    notes: "Hosted and private managed deployments enforce project access policies. The self-hosted Community Edition uses local JWT authentication for tunnel clients."
+    notes: "Enterprise customers can run the data plane on infrastructure of their choice, in a private cloud or on premises. The managed service and Enterprise support project access policies. Community Edition authenticates tunnel clients with locally signed tokens."
