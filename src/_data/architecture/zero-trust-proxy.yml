@@ -284,3 +284,13 @@ vendors:
     pricing: "Not Published"
     sales_channel: ""
     notes: ""
+
+  - company: "rstream"
+    product: "rstream"
+    url: "https://rstream.io/"
+    country: "FR"
+    license: "Commercial"
+    deployment: "SaaS or Self-hosted"
+    pricing: "Published"
+    sales_channel: ""
+    notes: "Hosted and private managed deployments enforce project access policies. The self-hosted Community Edition uses local JWT authentication for tunnel clients."
