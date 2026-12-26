@@ -284,3 +284,13 @@ vendors:
     pricing: "Not Published"
     sales_channel: ""
     notes: ""
+
+  - company: "rstream"
+    product: "rstream"
+    url: "https://rstream.io/"
+    country: "FR"
+    license: "Commercial"
+    deployment: "SaaS or Self-hosted"
+    pricing: "Published"
+    sales_channel: ""
+    notes: "Enterprise customers can run the data plane on infrastructure of their choice, in a private cloud or on premises. The managed service and Enterprise support project access policies. Community Edition authenticates tunnel clients with locally signed tokens."
